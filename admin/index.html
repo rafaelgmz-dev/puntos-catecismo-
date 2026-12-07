@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<title>Catequista · Puntos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body>
+<div class="prueba" id="aviso-prueba" hidden>Modo de prueba: los datos se guardan solo en este celular. Aún no está conectado a la base de datos.</div>
+
+<div id="pantalla-entrar" class="entrar" hidden>
+  <form class="tarjeta" id="form-entrar">
+    <h1>Entrar</h1>
+    <p class="nota" style="margin:0">Solo para el catequista.</p>
+    <label>Correo<input type="email" id="correo" autocomplete="username" required></label>
+    <label>Contraseña<input type="password" id="clave" autocomplete="current-password" required></label>
+    <button class="btn pri" type="submit">Entrar</button>
+    <p class="nota" id="error-entrar" role="alert" style="margin:0"></p>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="cab"><div class="in" id="cabecera"></div></header>
+  <main id="vista"></main>
+  <nav class="pestanas" aria-label="Secciones">
+    <a href="#lista" data-v="lista">Pasar lista</a>
+    <a href="#alumnos" data-v="alumnos">Alumnos</a>
+    <a href="#resumen" data-v="resumen">Resumen</a>
+    <a href="#ajustes" data-v="ajustes">Ajustes</a>
+  </nav>
+</div>
+
+<div class="hoja" id="hoja" hidden><div id="hoja-in" role="dialog" aria-modal="true"></div></div>
+<div class="aviso" id="aviso" role="status" hidden></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
